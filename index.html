@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fasto — Livraison e-commerce à Casablanca | Fast &amp; Fiable</title>
+<meta name="description" content="Fasto livre les colis des vendeurs en ligne à Casablanca : 20 DH en 24h, 25 DH en 3-4h, cashback sous 12h, retours gratuits, paiement à la livraison.">
+<meta name="theme-color" content="#014839">
+<style>
+:root{
+  --green:#014839;--green-d:#012f25;--green-m:#0a5c4a;--green-l:#e8f3ef;
+  --gold:#d9a93b;--gold-l:#f3d98a;--gold-d:#b8871c;
+  --ink:#0d2620;--muted:#5b6f69;--bg:#fbfaf6;--white:#fff;
+  --r:22px;--shadow:0 18px 50px -20px rgba(1,72,57,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+section{padding:84px 0}
+.ar{font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,Arial,sans-serif}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--gold-d);margin-bottom:12px}
+h2{font-size:clamp(1.8rem,5.5vw,2.8rem);line-height:1.15;color:var(--green);letter-spacing:-.02em}
+.sec-head{max-width:640px;margin-bottom:48px}
+.sec-head p{color:var(--muted);margin-top:14px;font-size:1.05rem}
+.sec-head .ar-line{display:block;margin-top:10px;color:var(--gold-d);font-weight:700;font-size:1.15rem}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:1rem;border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-gold{background:linear-gradient(135deg,var(--gold-l),var(--gold));color:var(--green-d);box-shadow:0 10px 28px -10px rgba(217,169,59,.8)}
+.btn-gold:hover{box-shadow:0 16px 34px -10px rgba(217,169,59,.9)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-green{background:var(--green);color:#fff}
+.btn-green:hover{background:var(--green-m)}
+.btn-block{width:100%}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(1,72,57,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.5rem;letter-spacing:-.02em}
+.logo-mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--gold-l),var(--gold));display:grid;place-items:center}
+.logo-mark svg{width:22px;height:22px}
+.logo small{display:none;font-size:.62rem;font-weight:600;letter-spacing:.1em;color:var(--gold-l);text-transform:uppercase;margin-left:2px;align-self:flex-end;padding-bottom:6px}
+.links{display:none;gap:30px;color:#dcebe6;font-weight:600;font-size:.95rem}
+.links a:hover{color:var(--gold-l)}
+.nav .btn{padding:10px 18px;font-size:.9rem}
+.nav-right{display:flex;align-items:center;gap:10px}
+.burger{background:none;border:0;width:42px;height:42px;display:grid;place-items:center;cursor:pointer;color:#fff}
+.burger svg{width:26px;height:26px}
+.mobile-menu{display:none;flex-direction:column;background:var(--green-d);padding:10px 20px 22px;border-top:1px solid rgba(255,255,255,.08)}
+.mobile-menu.open{display:flex}
+.mobile-menu a{color:#e8f3ef;padding:14px 4px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.08)}
+@media(min-width:900px){.links{display:flex}.burger{display:none}.mobile-menu{display:none!important}.logo small{display:block}}
+
+/* hero */
+.hero{position:relative;background:radial-gradient(900px 500px at 85% 0%,rgba(217,169,59,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(10,92,74,.9),transparent 60%),linear-gradient(160deg,var(--green) 0%,var(--green-d) 100%);color:#fff;padding:130px 0 80px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000 0%,transparent 80%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 80%)}
+.hero-grid{position:relative;display:grid;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:.85rem;font-weight:600;color:var(--gold-l);margin-bottom:20px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(217,169,59,.25)}
+.hero h1{font-size:clamp(2.3rem,8.2vw,4.3rem);line-height:1.05;letter-spacing:-.03em;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .sub{margin-top:20px;font-size:clamp(1.05rem,3.2vw,1.25rem);color:#d6e8e2;max-width:560px}
+.hero .sub b{color:#fff}
+.hero .darija{margin-top:14px;font-size:1.25rem;color:var(--gold-l);font-weight:700}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:.88rem;font-weight:600}
+.badge svg{width:18px;height:18px;color:var(--gold)}
+.track{margin-top:34px;background:#fff;border-radius:var(--r);padding:18px;box-shadow:var(--shadow);color:var(--ink);max-width:560px}
+.track label{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--green);font-size:.95rem;margin-bottom:10px}
+.track label svg{width:18px;height:18px;color:var(--gold-d)}
+.track-row{display:flex;flex-direction:column;gap:10px}
+.track input{width:100%;padding:15px 16px;border:2px solid #e2ebe8;border-radius:14px;font-size:1rem;font-family:inherit;outline:none;transition:border .2s}
+.track input:focus{border-color:var(--green)}
+.track small{display:block;margin-top:9px;color:var(--muted);font-size:.8rem}
+@media(min-width:520px){.track-row{flex-direction:row}.track-row .btn{flex:none}}
+
+/* hero visual */
+.visual{position:relative;display:none;justify-self:center;width:min(440px,100%);aspect-ratio:1}
+.v-card{position:absolute;inset:6%;border-radius:36px;background:linear-gradient(145deg,rgba(255,255,255,.14),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(8px)}
+.v-parcel{position:absolute;left:50%;top:50%;width:46%;transform:translate(-50%,-50%);animation:float 5s ease-in-out infinite}
+.v-chip{position:absolute;background:#fff;color:var(--ink);padding:12px 16px;border-radius:16px;font-weight:700;font-size:.88rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px}
+.v-chip b{color:var(--green);display:block;font-size:1.05rem;line-height:1.1}
+.v-chip span{font-weight:500;color:var(--muted);font-size:.74rem;display:block}
+.v-chip .ic{width:34px;height:34px;border-radius:10px;background:var(--green-l);color:var(--green);display:grid;place-items:center;flex:none}
+.v-chip .ic svg{width:18px;height:18px}
+.c1{top:6%;left:-4%;animation:float 6s ease-in-out infinite}
+.c2{bottom:10%;right:-4%;animation:float 6.5s ease-in-out infinite .6s}
+.c3{bottom:2%;left:6%;animation:float 7s ease-in-out infinite 1.2s}
+@keyframes float{0%,100%{transform:translate(var(--tx,0),0)}50%{transform:translate(var(--tx,0),-10px)}}
+.v-parcel{--tx:-50%;transform:translate(-50%,-50%)}
+.v-parcel{animation:floatP 5s ease-in-out infinite}
+@keyframes floatP{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,-56%)}}
+@media(min-width:960px){.hero-grid{grid-template-columns:1.15fr .85fr}.visual{display:block}}
+
+/* steps */
+.steps{display:grid;gap:18px;counter-reset:s}
+.step{position:relative;background:#fff;border-radius:var(--r);padding:28px 24px;border:1px solid #ece8da;transition:transform .3s,box-shadow .3s}
+.step:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.step .num{width:46px;height:46px;border-radius:14px;background:var(--green);color:var(--gold-l);display:grid;place-items:center;font-weight:800;font-size:1.2rem;margin-bottom:18px}
+.step h3{font-size:1.15rem;color:var(--green);margin-bottom:6px}
+.step p{color:var(--muted);font-size:.97rem}
+@media(min-width:640px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.steps{grid-template-columns:repeat(4,1fr)}
+  .step:not(:last-child)::after{content:"";position:absolute;top:50px;right:-18px;width:18px;border-top:2px dashed var(--gold)}}
+
+/* services */
+.bg-soft{background:var(--green-l)}
+.cards{display:grid;gap:18px}
+.card{background:#fff;border-radius:var(--r);padding:30px 26px;border:1px solid rgba(1,72,57,.08);transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.ico{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,var(--green),var(--green-m));color:var(--gold-l);display:grid;place-items:center;margin-bottom:20px}
+.ico svg{width:28px;height:28px}
+.card h3{font-size:1.2rem;color:var(--green);margin-bottom:8px}
+.card p{color:var(--muted);font-size:.97rem}
+.tag{display:inline-block;margin-top:16px;padding:5px 12px;border-radius:999px;background:var(--green-l);color:var(--green);font-size:.8rem;font-weight:700}
+@media(min-width:640px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(4,1fr)}}
+
+/* pricing */
+.price-grid{display:grid;gap:22px;max-width:860px;margin-inline:auto}
+.price{position:relative;background:#fff;border-radius:28px;padding:36px 28px;border:2px solid #e8e3d2}
+.price.hot{background:linear-gradient(160deg,var(--green),var(--green-d));color:#fff;border-color:var(--gold);box-shadow:0 30px 70px -25px rgba(1,72,57,.7)}
+.ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--gold-l),var(--gold));color:var(--green-d);font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:7px 16px;border-radius:999px;white-space:nowrap}
+.price h3{font-size:1.2rem;color:var(--green)}
+.price.hot h3{color:var(--gold-l)}
+.amount{display:flex;align-items:baseline;gap:6px;margin:14px 0 4px}
+.amount b{font-size:3.6rem;line-height:1;letter-spacing:-.04em}
+.amount span{font-size:1.2rem;font-weight:700;color:var(--gold-d)}
+.price.hot .amount span{color:var(--gold)}
+.per{color:var(--muted);font-size:.92rem}
+.price.hot .per{color:#cfe3dc}
+.price ul{list-style:none;margin:24px 0 28px;display:grid;gap:12px}
+.price li{display:flex;gap:10px;align-items:flex-start;font-size:.97rem}
+.price li svg{width:20px;height:20px;flex:none;color:var(--gold-d);margin-top:2px}
+.price.hot li svg{color:var(--gold)}
+.note{text-align:center;color:var(--muted);margin-top:26px;font-size:.92rem}
+@media(min-width:720px){.price-grid{grid-template-columns:1fr 1fr}.price.hot{transform:scale(1.04)}}
+
+/* compare */
+.table-wrap{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid rgba(1,72,57,.1);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:0}
+th,td{padding:18px 14px;text-align:left;font-size:.92rem;vertical-align:middle}
+thead th{background:var(--green);color:#fff;font-size:.9rem}
+thead th.f{background:linear-gradient(135deg,var(--gold-l),var(--gold));color:var(--green-d)}
+tbody tr:not(:last-child) td{border-bottom:1px solid #ece8da}
+td:first-child{font-weight:700;color:var(--green)}
+td.f{background:#fbf6e6;font-weight:700;color:var(--green-d)}
+td.c{color:var(--muted)}
+.ok{display:inline-flex;align-items:center;gap:6px}
+.ok svg{width:18px;height:18px;color:var(--green);flex:none}
+@media(min-width:640px){th,td{padding:22px 26px;font-size:1rem}}
+.perks{display:grid;gap:14px;margin-top:30px}
+.perk{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:16px 18px;border:1px solid rgba(1,72,57,.08);font-weight:600;color:var(--green)}
+.perk .ico{width:44px;height:44px;margin:0;border-radius:13px;flex:none}
+.perk .ico svg{width:22px;height:22px}
+@media(min-width:760px){.perks{grid-template-columns:repeat(3,1fr)}}
+
+/* faq */
+.faq{max-width:800px;margin-inline:auto;display:grid;gap:12px}
+.qa{background:#fff;border-radius:18px;border:1px solid #e8e3d2;overflow:hidden;transition:border .2s,box-shadow .2s}
+.qa.open{border-color:var(--gold);box-shadow:var(--shadow)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;background:none;border:0;cursor:pointer;font:inherit;font-weight:700;color:var(--green);text-align:left;font-size:1.02rem}
+.qa .plus{width:30px;height:30px;border-radius:50%;background:var(--green-l);display:grid;place-items:center;flex:none;transition:transform .3s,background .3s}
+.qa .plus svg{width:16px;height:16px}
+.qa.open .plus{transform:rotate(45deg);background:var(--gold);color:var(--green-d)}
+.ans{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.ans p{padding:0 22px 22px;color:var(--muted)}
+
+/* final cta */
+.cta-band{background:radial-gradient(600px 300px at 90% 0%,rgba(217,169,59,.28),transparent 60%),linear-gradient(150deg,var(--green),var(--green-d));color:#fff;border-radius:34px;padding:56px 26px;text-align:center;position:relative;overflow:hidden}
+.cta-band h2{color:#fff;max-width:640px;margin:0 auto}
+.cta-band p{color:#d6e8e2;margin:16px auto 0;max-width:520px;font-size:1.08rem}
+.cta-band .ar-line{display:block;margin-top:14px;color:var(--gold-l);font-weight:700;font-size:1.3rem}
+.cta-band .cta-row{justify-content:center}
+.cta-section{padding-top:20px}
+
+/* footer */
+footer{background:var(--green-d);color:#bfd6cf;padding:60px 0 30px;margin-top:60px}
+.foot{display:grid;gap:34px}
+footer .logo{margin-bottom:14px}
+footer p{max-width:320px;font-size:.95rem}
+footer h4{color:#fff;margin-bottom:14px;font-size:1rem}
+footer ul{list-style:none;display:grid;gap:10px;font-size:.95rem}
+footer a:hover{color:var(--gold-l)}
+.soc{display:flex;align-items:center;gap:10px}
+.soc svg{width:20px;height:20px;color:var(--gold)}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:44px;padding-top:22px;font-size:.85rem;display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+@media(min-width:760px){.foot{grid-template-columns:1.4fr 1fr 1fr}}
+
+/* floating whatsapp */
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:32px;height:32px}
+.fab::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2.2s infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.8}100%{transform:scale(1.6);opacity:0}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.22-8.23 8.22Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07s.88 2.4 1 2.56c.12.17 1.73 2.64 4.2 3.7.59.25 1.05.4 1.4.51.59.19 1.13.16 1.55.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.16-.48-.29Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5V8Z"/><path d="m3 8 9 5 9-5M12 13v8"/></g></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14 4 9l5-5"/><path d="M4 9h10a6 6 0 0 1 0 12h-3"/></g></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 12h.01M18 12h.01"/></g></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.2 8 8 9 4.8-1 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></g></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h12v10H2zM14 10h4l4 3v3h-8"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></g></symbol>
+</svg>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Fasto">
+      <span class="logo-mark"><svg viewBox="0 0 24 24"><path fill="#012f25" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
+      Fasto<small>Fast &amp; Fiable</small>
+    </a>
+    <nav class="links" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#process">Comment ça marche</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <a class="btn btn-gold" href="https://wa.me/212777878397" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mmenu">
+    <a href="#services">Services</a>
+    <a href="#tarifs">Tarifs</a>
+    <a href="#process">Comment ça marche</a>
+    <a href="#faq">FAQ</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill rv"><i></i>Casablanca uniquement · Vendeurs en ligne</span>
+      <h1 class="rv d1">Livraison e-commerce à <em>Casablanca</em></h1>
+      <p class="sub rv d2">Vos clients reçoivent vite, et <b>vous récupérez votre argent en 12h</b> par virement instantané. Livraison à partir de 20 DH, retours gratuits.</p>
+      <p class="darija ar rv d2" dir="rtl" lang="ar">فلوسك كترجع ليك فـ 12 ساعة!</p>
+      <div class="cta-row rv d3">
+        <a class="btn btn-gold" href="https://wa.me/212777878397" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Parler sur WhatsApp</a>
+        <a class="btn btn-ghost" href="#tarifs">Voir les tarifs</a>
+      </div>
+      <div class="badges rv d3">
+        <span class="badge"><svg><use href="#i-cash"/></svg>Cashback 12h</span>
+        <span class="badge"><svg><use href="#i-return"/></svg>Retours gratuits</span>
+        <span class="badge"><svg><use href="#i-phone"/></svg>Appel de confirmation</span>
+      </div>
+
+      <form class="track rv d3" id="trackForm" autocomplete="off">
+        <label for="trackInput"><svg><use href="#i-search"/></svg>Suivre un colis</label>
+        <div class="track-row">
+          <input id="trackInput" type="text" placeholder="Numéro de colis ou de suivi" aria-label="Numéro de colis">
+          <button class="btn btn-green" type="submit">Suivre</button>
+        </div>
+        <small>Le suivi se fait par WhatsApp : envoyez votre numéro, on vous répond.</small>
+      </form>
+    </div>
+
+    <div class="visual rv d2" aria-hidden="true">
+      <div class="v-card"></div>
+      <svg class="v-parcel" viewBox="0 0 200 200">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d98a"/><stop offset="1" stop-color="#d9a93b"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c8962b"/><stop offset="1" stop-color="#e5bd5a"/></linearGradient>
+        </defs>
+        <path d="M100 20 175 58v84l-75 38-75-38V58z" fill="url(#g1)"/>
+        <path d="M100 20 175 58 100 96 25 58z" fill="#f7e3a3"/>
+        <path d="M100 96v84l75-38V58z" fill="url(#g2)"/>
+        <path d="M100 20 62 39l75 38 38-19z" fill="#014839" opacity=".85"/>
+        <path d="M100 96v84" stroke="#014839" stroke-width="0" />
+        <rect x="118" y="108" width="40" height="26" rx="4" fill="#014839" opacity=".9" transform="skewY(-26) translate(0 62)"/>
+      </svg>
+      <div class="v-chip c1"><span class="ic"><svg><use href="#i-bolt"/></svg></span><div><b>3-4 heures</b><span>Livraison same-day</span></div></div>
+      <div class="v-chip c2"><span class="ic"><svg><use href="#i-cash"/></svg></span><div><b>Cashback 12h</b><span>Virement instantané</span></div></div>
+      <div class="v-chip c3"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><b>Casablanca</b><span>Colis &lt; 1 kg</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMENT ÇA MARCHE -->
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Comment ça marche</span>
+      <h2>4 étapes, zéro stress</h2>
+      <p>Vous vendez, on s'occupe du reste.</p>
+      <span class="ar-line ar" dir="rtl" lang="ar">أنت بِع، وإحنا نوصلو</span>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="num">1</div><h3>Contactez-nous</h3><p>Écrivez-nous sur WhatsApp pour démarrer en quelques minutes.</p></div>
+      <div class="step rv d1"><div class="num">2</div><h3>On récupère le colis</h3><p>Votre colis est pris en charge pour la livraison à Casablanca.</p></div>
+      <div class="step rv d2"><div class="num">3</div><h3>Appel de confirmation</h3><p>On appelle votre client avant chaque livraison pour confirmer.</p></div>
+      <div class="step rv d3"><div class="num">4</div><h3>Livraison + cashback 12h</h3><p>Le colis est livré et votre argent revient en 12h par virement instantané.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="bg-soft">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Services</span>
+      <h2>Tout ce qu'il faut à votre boutique en ligne</h2>
+      <p>Des services simples, pensés pour les vendeurs.</p>
+      <span class="ar-line ar" dir="rtl" lang="ar">خدمات بسيطة وفعّالة</span>
+    </div>
+    <div class="cards">
+      <article class="card rv"><div class="ico"><svg><use href="#i-truck"/></svg></div><h3>Livraison standard</h3><p>Vos colis livrés à Casablanca sous 24h, au tarif de 20 DH.</p><span class="tag">20 DH · 24h</span></article>
+      <article class="card rv d1"><div class="ico"><svg><use href="#i-bolt"/></svg></div><h3>Livraison same-day</h3><p>Une urgence ? Votre colis est livré en 3 à 4 heures.</p><span class="tag">25 DH · 3-4h</span></article>
+      <article class="card rv d2"><div class="ico"><svg><use href="#i-return"/></svg></div><h3>Retours gratuits</h3><p>Un client change d'avis ? Le retour du colis ne vous coûte rien.</p><span class="tag">0 DH</span></article>
+      <article class="card rv d3"><div class="ico"><svg><use href="#i-cash"/></svg></div><h3>Paiement à la livraison</h3><p>Le client paie en espèces à la réception, et vous recevez votre argent en 12h.</p><span class="tag">COD · Cashback 12h</span></article>
+    </div>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section id="tarifs">
+  <div class="wrap">
+    <div class="sec-head rv" style="margin-inline:auto;text-align:center">
+      <span class="eyebrow">Tarifs</span>
+      <h2>Des prix clairs, sans surprise</h2>
+      <p>Deux formules, une seule zone : Casablanca.</p>
+      <span class="ar-line ar" dir="rtl" lang="ar">ثمن واضح وبلا مفاجآت</span>
+    </div>
+    <div class="price-grid">
+      <article class="price rv">
+        <h3>Standard</h3>
+        <div class="amount"><b>20</b><span>DH</span></div>
+        <p class="per">par colis · livraison sous 24h</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Livraison à Casablanca sous 24h</li>
+          <li><svg><use href="#i-check"/></svg>Appel de confirmation avant livraison</li>
+          <li><svg><use href="#i-check"/></svg>Paiement à la livraison (COD)</li>
+          <li><svg><use href="#i-check"/></svg>Cashback sous 12h</li>
+          <li><svg><use href="#i-check"/></svg>Retours gratuits</li>
+        </ul>
+        <a class="btn btn-green btn-block" href="https://wa.me/212777878397" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Commencer en standard</a>
+      </article>
+      <article class="price hot rv d1">
+        <span class="ribbon">Le plus rapide</span>
+        <h3>Same-day</h3>
+        <div class="amount"><b>25</b><span>DH</span></div>
+        <p class="per">par colis · livraison en 3-4 heures</p>
+        <ul>
+          <li><svg><use href="#i-check"/></svg>Livraison à Casablanca en 3-4 heures</li>
+          <li><svg><use href="#i-check"/></svg>Appel de confirmation avant livraison</li>
+          <li><svg><use href="#i-check"/></svg>Paiement à la livraison (COD)</li>
+          <li><svg><use href="#i-check"/></svg>Cashback sous 12h</li>
+          <li><svg><use href="#i-check"/></svg>Retours gratuits</li>
+        </ul>
+        <a class="btn btn-gold btn-block" href="https://wa.me/212777878397" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Choisir le same-day</a>
+      </article>
+    </div>
+    <p class="note rv">Colis de moins de 1 kg · Livraison à Casablanca uniquement.</p>
+  </div>
+</section>
+
+<!-- POURQUOI FASTO -->
+<section class="bg-soft" id="pourquoi">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Pourquoi Fasto</span>
+      <h2>Fasto vs livraison classique</h2>
+      <p>Ce qui change vraiment pour votre trésorerie et vos clients.</p>
+      <span class="ar-line ar" dir="rtl" lang="ar">علاش فاستو؟</span>
+    </div>
+    <div class="table-wrap rv">
+      <table>
+        <thead><tr><th></th><th class="f">Fasto</th><th>Livraison classique</th></tr></thead>
+        <tbody>
+          <tr><td>Cashback</td><td class="f"><span class="ok"><svg><use href="#i-check"/></svg>Sous 12h, virement instantané</span></td><td class="c">Selon le transporteur</td></tr>
+          <tr><td>Retours</td><td class="f"><span class="ok"><svg><use href="#i-check"/></svg>Gratuits</span></td><td class="c">Souvent facturés</td></tr>
+          <tr><td>Appel de confirmation</td><td class="f"><span class="ok"><svg><use href="#i-check"/></svg>Avant chaque livraison</span></td><td class="c">Pas systématique</td></tr>
+          <tr><td>Livraison le jour même</td><td class="f"><span class="ok"><svg><use href="#i-check"/></svg>3-4h pour 25 DH</span></td><td class="c">Selon l'offre</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="perks">
+      <div class="perk rv"><span class="ico"><svg><use href="#i-cash"/></svg></span>Cashback 12h</div>
+      <div class="perk rv d1"><span class="ico"><svg><use href="#i-return"/></svg></span>Retours gratuits</div>
+      <div class="perk rv d2"><span class="ico"><svg><use href="#i-phone"/></svg></span>Appel de confirmation</div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head rv" style="margin-inline:auto;text-align:center">
+      <span class="eyebrow">FAQ</span>
+      <h2>Questions fréquentes</h2>
+      <span class="ar-line ar" dir="rtl" lang="ar">عندك سؤال؟ لقيتي الجواب هنا</span>
+    </div>
+    <div class="faq">
+      <div class="qa rv"><button aria-expanded="false"><span>Quelles zones livrez-vous ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>Nous livrons uniquement à Casablanca, pour les vendeurs en ligne et les entreprises.</p></div></div>
+      <div class="qa rv"><button aria-expanded="false"><span>Quel est le poids maximum d'un colis ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>Nous prenons en charge les colis de moins de 1 kg.</p></div></div>
+      <div class="qa rv"><button aria-expanded="false"><span>Quand est-ce que je reçois mon argent ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>Grâce au cashback, vous récupérez votre argent sous 12 heures par virement instantané.</p></div></div>
+      <div class="qa rv"><button aria-expanded="false"><span>Comment fonctionnent les retours ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>Les retours sont gratuits. Si un client refuse ou renvoie un colis, vous ne payez rien de plus.</p></div></div>
+      <div class="qa rv"><button aria-expanded="false"><span>Comment commencer avec Fasto ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>C'est simple : écrivez-nous sur WhatsApp au 0777 878 397 et on vous explique la suite.</p></div></div>
+      <div class="qa rv"><button aria-expanded="false"><span>Quels sont les délais de livraison ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>La livraison standard (20 DH) se fait sous 24h. La livraison same-day (25 DH) se fait en 3 à 4 heures. Dans les deux cas, nous appelons le client avant la livraison pour confirmer.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="cta-section">
+  <div class="wrap">
+    <div class="cta-band rv">
+      <h2>Prêt à livrer plus vite, et à être payé plus vite ?</h2>
+      <p>Écrivez-nous sur WhatsApp et lancez vos livraisons à Casablanca.</p>
+      <span class="ar-line ar" dir="rtl" lang="ar">فاستو — سريع وموثوق</span>
+      <div class="cta-row">
+        <a class="btn btn-gold" href="https://wa.me/212777878397" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Démarrer sur WhatsApp</a>
+        <a class="btn btn-ghost" href="#tarifs">Revoir les tarifs</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <a href="#top" class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24"><path fill="#012f25" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>Fasto</a>
+        <p>Fast &amp; Fiable. Livraison e-commerce à Casablanca pour les vendeurs en ligne.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#tarifs">Tarifs</a></li>
+          <li><a href="#process">Comment ça marche</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li class="soc"><svg><use href="#i-wa"/></svg><a href="https://wa.me/212777878397" target="_blank" rel="noopener">0777 878 397</a></li>
+          <li class="soc"><svg><use href="#i-insta"/></svg><a href="https://www.instagram.com/fastoexpress.ma" target="_blank" rel="noopener">@fastoexpress.ma</a></li>
+          <li class="soc"><svg><use href="#i-pin"/></svg>Casablanca, Maroc</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy"><span>© <span id="yr">2026</span> Fasto. Tous droits réservés.</span><span>Casablanca uniquement · Colis &lt; 1 kg</span></div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/212777878397" target="_blank" rel="noopener" aria-label="Contacter Fasto sur WhatsApp"><svg><use href="#i-wa"/></svg></a>
+
+<script>
+(function(){
+  // year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // mobile menu
+  var burger = document.getElementById('burger'), menu = document.getElementById('mmenu');
+  burger.addEventListener('click', function(){
+    var open = menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+    burger.querySelector('use').setAttribute('href', open ? '#i-x' : '#i-menu');
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded', 'false');
+      burger.querySelector('use').setAttribute('href', '#i-menu');
+    });
+  });
+
+  // FAQ accordion
+  var items = document.querySelectorAll('.qa');
+  items.forEach(function(qa){
+    var btn = qa.querySelector('button'), ans = qa.querySelector('.ans');
+    btn.addEventListener('click', function(){
+      var isOpen = qa.classList.contains('open');
+      items.forEach(function(o){
+        o.classList.remove('open');
+        o.querySelector('button').setAttribute('aria-expanded', 'false');
+        o.querySelector('.ans').style.maxHeight = null;
+      });
+      if(!isOpen){
+        qa.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      }
+    });
+  });
+
+  // Tracking: handled via WhatsApp (no tracking system is invented)
+  document.getElementById('trackForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('trackInput').value.trim();
+    var msg = v ? 'Bonjour Fasto, je voudrais suivre mon colis : ' + v : 'Bonjour Fasto, je voudrais suivre mon colis.';
+    window.open('https://wa.me/212777878397?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  });
+
+  // scroll reveal
+  var els = document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){ io.observe(el); });
+  } else {
+    els.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
