@@ -280,6 +280,11 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid #e0eee6}
 .track input{padding:22px 20px;font-size:1.2rem}
 .track .btn{padding:22px 36px;font-size:1.08rem}
 .track-tabs span{font-size:1.1rem}
+
+.lang{display:flex;gap:4px;border:1.5px solid #a9d3c0;border-radius:999px;padding:3px}
+.lang button{border:0;background:none;padding:6px 11px;border-radius:999px;font-weight:700;cursor:pointer;color:#014839;font-size:.85rem}
+.lang button.on{background:#014839;color:#f3d98a}
+@media(max-width:640px){.lang button{padding:5px 8px;font-size:.78rem}}
 </style>
 </head>
 <body>
@@ -319,6 +324,7 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid #e0eee6}
       <a href="#faq">FAQ</a>
     </nav>
     <div class="nav-right"><a class="nav-phone" href="tel:+212777878397">0777 878 397</a>
+      <span class="lang" id="langSel"><button data-lang="fr" class="on">FR</button><button data-lang="ar">عربي</button><button data-lang="en">EN</button></span>
       <span class="auth-btns"><a class="btn-login" href="login.html">تسجيل الدخول</a><a class="btn btn-gold" href="signup.html">إنشاء حساب</a></span>
       <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
     </div>
@@ -647,6 +653,39 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid #e0eee6}
     els.forEach(function(el){ el.classList.add('in'); });
   }
 })();
+</script>
+
+<script>
+const I18N={
+ar:{"Services":"الخدمات","Tarifs":"الأسعار","Comment ça marche":"كيفاش كنخدمو","Zones":"المناطق","FAQ":"الأسئلة","تسجيل الدخول":"تسجيل الدخول","إنشاء حساب":"إنشاء حساب",
+"Les experts de la livraison e-commerce à Casablanca":"خبراء توصيل التجارة الإلكترونية في الدار البيضاء",
+"Parler sur WhatsApp":"تكلم معنا في واتساب","Voir les tarifs":"شوف الأسعار","Cashback 12h":"كاش باك 12 ساعة","Retours gratuits":"إرجاع مجاني","Appel de confirmation":"مكالمة تأكيد","Paiement à la livraison (COD)":"الدفع عند الاستلام",
+"Suivre mon colis":"تتبع الطلبية","Tarifs et devis":"الأسعار والعروض","Envoyer un colis":"صيفط كولية","Suivre un colis":"تتبع كولية","SUIVRE MON COLIS":"تتبع الطلبية",
+"4 étapes, zéro stress":"4 خطوات، بلا ستريس","Contactez-nous":"تواصل معنا","On récupère le colis":"كناخدو الكولية","Livraison + cashback 12h":"التوصيل + كاش باك 12 ساعة",
+"Tout ce qu'il faut à votre boutique en ligne":"كل ما يحتاجه متجرك الإلكتروني","Livraison standard":"توصيل عادي","Livraison same-day":"توصيل في نفس اليوم","Paiement à la livraison":"الدفع عند الاستلام",
+"Des prix clairs, sans surprise":"أسعار واضحة، بلا مفاجآت","On livre partout à Casablanca":"كنوصلو في كل الدار البيضاء","Questions fréquentes":"الأسئلة الشائعة",
+"Prêt à livrer plus vite, et à être payé plus vite ?":"جاهز توصل أسرع وتخلص أسرع؟","Vous vendez":"أنت تبيع","On récupère":"كناخدو","On confirme":"كنأكدو","On livre":"كنوصلو"},
+en:{"Services":"Services","Tarifs":"Pricing","Comment ça marche":"How it works","Zones":"Zones","FAQ":"FAQ","تسجيل الدخول":"Log in","إنشاء حساب":"Create account",
+"Les experts de la livraison e-commerce à Casablanca":"The e-commerce delivery experts in Casablanca",
+"Parler sur WhatsApp":"Chat on WhatsApp","Voir les tarifs":"See pricing","Cashback 12h":"12h cashback","Retours gratuits":"Free returns","Appel de confirmation":"Confirmation call","Paiement à la livraison (COD)":"Cash on delivery (COD)",
+"Suivre mon colis":"Track my parcel","Tarifs et devis":"Rates & quotes","Envoyer un colis":"Send a parcel","Suivre un colis":"Track a parcel","SUIVRE MON COLIS":"TRACK MY PARCEL",
+"4 étapes, zéro stress":"4 steps, zero stress","Contactez-nous":"Contact us","On récupère le colis":"We pick up the parcel","Livraison + cashback 12h":"Delivery + 12h cashback",
+"Tout ce qu'il faut à votre boutique en ligne":"Everything your online shop needs","Livraison standard":"Standard delivery","Livraison same-day":"Same-day delivery","Paiement à la livraison":"Cash on delivery",
+"Des prix clairs, sans surprise":"Clear prices, no surprises","On livre partout à Casablanca":"We deliver all over Casablanca","Questions fréquentes":"Frequently asked questions",
+"Prêt à livrer plus vite, et à être payé plus vite ?":"Ready to deliver faster, and get paid faster?","Vous vendez":"You sell","On récupère":"We pick up","On confirme":"We confirm","On livre":"We deliver"}};
+const orig=new Map();
+document.querySelectorAll('a,button,h1,h2,h3,span,b,label,p').forEach(el=>{
+  if(el.children.length===0){const t=el.textContent.trim();if(t)orig.set(el,t);}
+});
+function setLang(l){
+  document.querySelectorAll('#langSel button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==='ar')?'rtl':'ltr';
+  orig.forEach((fr,el)=>{el.textContent=(l==='fr')?fr:((I18N[l]&&I18N[l][fr])||fr);});
+  try{localStorage.setItem('fasto-lang',l)}catch(e){}
+}
+document.getElementById('langSel').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.lang);});
+try{const s=localStorage.getItem('fasto-lang');if(s&&s!=='fr')setLang(s);}catch(e){}
 </script>
 </body>
 </html>
