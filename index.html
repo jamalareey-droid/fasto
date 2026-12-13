@@ -262,6 +262,16 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid #e3ecf7}
 .v-card{background:linear-gradient(145deg,#dff1fb,#ffffff);border:1px solid #cfe3f5}
 .pin-label{fill:#14418c}
 .hero-tag{margin-top:22px;font-weight:700;letter-spacing:.04em;color:#33506e;text-transform:uppercase;font-size:.9rem}
+
+/* big tracking card right */
+.track{max-width:none;width:100%;padding:34px 32px;border-radius:28px;border:2px solid #f3d98a;box-shadow:0 30px 70px -25px rgba(10,42,94,.45);position:relative;align-self:center}
+.track::before{content:"📦 Suivi en direct";position:absolute;top:-16px;left:28px;background:linear-gradient(135deg,#f3d98a,#d9a93b);color:#061c40;font-weight:800;font-size:.85rem;padding:7px 16px;border-radius:999px}
+.track-tabs span{font-size:1.02rem;padding:14px 6px}
+.track label{font-size:1.1rem;margin-top:6px}
+.track input{padding:19px 18px;font-size:1.12rem;border-radius:16px}
+.track .btn{padding:19px 30px;font-size:1.02rem;border-radius:16px;background:linear-gradient(135deg,#14418c,#0a2a5e);color:#fff}
+.track small{font-size:.9rem;margin-top:14px}
+@media(min-width:960px){.hero-grid{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
@@ -333,7 +343,11 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid #e3ecf7}
         <span class="badge"><svg><use href="#i-cash"/></svg>Paiement à la livraison (COD)</span>
       </div>
 
-      <form class="track rv d3" id="trackForm" autocomplete="off">
+      
+      <p class="hero-tag rv d3">De Maârif à Sidi Bernoussi, vos colis livrés à votre adresse !</p>
+    </div>
+
+    <form class="track rv d3" id="trackForm" autocomplete="off">
         <div class="track-tabs"><span class="on">🔍 Suivre mon colis</span><span>🧮 Tarifs et devis</span><span>📦 Envoyer un colis</span></div>
         <label for="trackInput"><svg><use href="#i-search"/></svg>Suivre un colis</label>
         <div class="track-row">
@@ -342,10 +356,7 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid #e3ecf7}
         </div>
         <small>Le suivi se fait par WhatsApp : envoyez votre numéro, on vous répond.</small>
       </form>
-      <p class="hero-tag rv d3">De Maârif à Sidi Bernoussi, vos colis livrés à votre adresse !</p>
-    </div>
-
-    <div class="visual rv d2" aria-hidden="true">
+    <div class="visual rv d2" aria-hidden="true" style="display:none">
       <div class="v-card"></div>
       <svg style="position:absolute;inset:6%;width:88%;height:88%" viewBox="0 0 400 400" aria-hidden="true">
         <g stroke="rgba(255,255,255,.14)" stroke-width="10"><path d="M0 90h400M0 190h400M0 290h400M80 0v400M190 0v400M300 0v400"/></g>
