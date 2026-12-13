@@ -6,6 +6,14 @@
 <title>Fasto — Livraison e-commerce à Casablanca | Fast &amp; Fiable</title>
 <meta name="description" content="Fasto livre les colis des vendeurs en ligne à Casablanca : 20 DH en 24h, 25 DH en 3-4h, cashback sous 12h, retours gratuits, paiement à la livraison.">
 <meta name="theme-color" content="#014839">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23014839'/%3E%3Cpath fill='%23d9a93b' d='M36 8 16 36h13l-3 20 22-30H34l2-18z'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:title" content="Fasto — Livraison e-commerce à Casablanca | Fast &amp; Fiable">
+<meta property="og:description" content="On récupère le colis chez vous, on le livre chez votre client à Casablanca. 20 DH en 24h, 25 DH en 3-4h, cashback sous 12h, retours gratuits, COD.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Fasto — Livraison e-commerce à Casablanca">
+<meta name="twitter:description" content="Livraison à Casablanca pour vendeurs en ligne : cashback 12h, retours gratuits, paiement à la livraison.">
 <style>
 :root{
   --green:#014839;--green-d:#012f25;--green-m:#0a5c4a;--green-l:#e8f3ef;
@@ -206,6 +214,26 @@ footer a:hover{color:var(--gold-l)}
 .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+
+/* delivery journey + zones */
+.journey{background:#fff;border-bottom:1px solid #ece8da;padding:34px 0}
+.journey-row{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.j-step{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;flex:1;min-width:96px}
+.j-step .ic{width:56px;height:56px;border-radius:18px;background:var(--green-l);color:var(--green);display:grid;place-items:center}
+.j-step .ic svg{width:28px;height:28px}
+.j-step b{color:var(--green);font-size:.92rem;line-height:1.2}
+.j-step span{color:var(--muted);font-size:.78rem}
+.j-arrow{color:var(--gold);font-weight:800;font-size:1.3rem;flex:none}
+.zones{display:flex;flex-wrap:wrap;gap:10px}
+.zone{padding:10px 16px;border-radius:999px;background:#fff;border:1.5px solid #e3ddc8;font-weight:600;color:var(--green);font-size:.95rem}
+.zone.hot{background:var(--green);color:var(--gold-l);border-color:var(--green)}
+.nav-phone{display:none;color:#fff;font-weight:700;font-size:.95rem}
+@media(min-width:900px){.nav-phone{display:block}}
+.visual{display:block!important;margin-top:8px}
+.route-line{stroke-dasharray:7 7;animation:dash 22s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-560}}
+.pin-label{font:700 11px system-ui;fill:#e8f3ef}
+@media(prefers-reduced-motion:reduce){.route-line,.v-parcel,.v-chip{animation:none!important}}
 </style>
 </head>
 <body>
@@ -241,9 +269,10 @@ footer a:hover{color:var(--gold-l)}
       <a href="#services">Services</a>
       <a href="#tarifs">Tarifs</a>
       <a href="#process">Comment ça marche</a>
+      <a href="#zones">Zones</a>
       <a href="#faq">FAQ</a>
     </nav>
-    <div class="nav-right">
+    <div class="nav-right"><a class="nav-phone" href="tel:+212777878397">0777 878 397</a>
       <a class="btn btn-gold" href="https://wa.me/212777878397" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
       <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
     </div>
@@ -263,7 +292,7 @@ footer a:hover{color:var(--gold-l)}
     <div>
       <span class="pill rv"><i></i>Casablanca uniquement · Vendeurs en ligne</span>
       <h1 class="rv d1">Livraison e-commerce à <em>Casablanca</em></h1>
-      <p class="sub rv d2">Vos clients reçoivent vite, et <b>vous récupérez votre argent en 12h</b> par virement instantané. Livraison à partir de 20 DH, retours gratuits.</p>
+      <p class="sub rv d2">On récupère le colis chez vous, on le livre chez votre client à Casablanca, et <b>vous récupérez votre argent en 12h</b>. À partir de 20 DH, retours gratuits.</p>
       <p class="darija ar rv d2" dir="rtl" lang="ar">فلوسك كترجع ليك فـ 12 ساعة!</p>
       <div class="cta-row rv d3">
         <a class="btn btn-gold" href="https://wa.me/212777878397" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Parler sur WhatsApp</a>
@@ -273,6 +302,7 @@ footer a:hover{color:var(--gold-l)}
         <span class="badge"><svg><use href="#i-cash"/></svg>Cashback 12h</span>
         <span class="badge"><svg><use href="#i-return"/></svg>Retours gratuits</span>
         <span class="badge"><svg><use href="#i-phone"/></svg>Appel de confirmation</span>
+        <span class="badge"><svg><use href="#i-cash"/></svg>Paiement à la livraison (COD)</span>
       </div>
 
       <form class="track rv d3" id="trackForm" autocomplete="off">
@@ -287,6 +317,15 @@ footer a:hover{color:var(--gold-l)}
 
     <div class="visual rv d2" aria-hidden="true">
       <div class="v-card"></div>
+      <svg style="position:absolute;inset:6%;width:88%;height:88%" viewBox="0 0 400 400" aria-hidden="true">
+        <g stroke="rgba(255,255,255,.14)" stroke-width="10"><path d="M0 90h400M0 190h400M0 290h400M80 0v400M190 0v400M300 0v400"/></g>
+        <path class="route-line" d="M55 330 C120 250 110 200 185 185 S300 120 345 65" fill="none" stroke="#d9a93b" stroke-width="4" stroke-linecap="round"/>
+        <g fill="#d9a93b"><circle cx="55" cy="330" r="8"/><circle cx="185" cy="185" r="8"/><circle cx="345" cy="65" r="8"/></g>
+        <g fill="#fff"><circle cx="55" cy="330" r="3.5"/><circle cx="185" cy="185" r="3.5"/><circle cx="345" cy="65" r="3.5"/></g>
+        <text class="pin-label" x="30" y="360">Hay Hassani</text>
+        <text class="pin-label" x="160" y="165">Maârif</text>
+        <text class="pin-label" x="285" y="45">Aïn Sebaâ</text>
+      </svg>
       <svg class="v-parcel" viewBox="0 0 200 200">
         <defs>
           <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d98a"/><stop offset="1" stop-color="#d9a93b"/></linearGradient>
@@ -301,10 +340,18 @@ footer a:hover{color:var(--gold-l)}
       </svg>
       <div class="v-chip c1"><span class="ic"><svg><use href="#i-bolt"/></svg></span><div><b>3-4 heures</b><span>Livraison same-day</span></div></div>
       <div class="v-chip c2"><span class="ic"><svg><use href="#i-cash"/></svg></span><div><b>Cashback 12h</b><span>Virement instantané</span></div></div>
-      <div class="v-chip c3"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><b>Casablanca</b><span>Colis &lt; 1 kg</span></div></div>
+      <div class="v-chip c3"><span class="ic"><svg><use href="#i-pin"/></svg></span><div><b>Casablanca</b><span>Tout Casablanca</span></div></div>
     </div>
   </div>
 </section>
+
+<div class="journey"><div class="wrap journey-row">
+  <div class="j-step"><span class="ic"><svg><use href="#i-truck"/></svg></span><b>Vous vendez</b><span>Commande reçue</span></div><span class="j-arrow">→</span>
+  <div class="j-step"><span class="ic"><svg><use href="#i-pin"/></svg></span><b>On récupère</b><span>Chez vous, à Casa</span></div><span class="j-arrow">→</span>
+  <div class="j-step"><span class="ic"><svg><use href="#i-phone"/></svg></span><b>On confirme</b><span>Appel au client</span></div><span class="j-arrow">→</span>
+  <div class="j-step"><span class="ic"><svg><use href="#i-check"/></svg></span><b>On livre</b><span>Chez votre client</span></div><span class="j-arrow">→</span>
+  <div class="j-step"><span class="ic"><svg><use href="#i-cash"/></svg></span><b>Cashback 12h</b><span>Virement instantané</span></div>
+</div></div>
 
 <!-- COMMENT ÇA MARCHE -->
 <section id="process">
@@ -380,7 +427,20 @@ footer a:hover{color:var(--gold-l)}
         <a class="btn btn-gold btn-block" href="https://wa.me/212777878397" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Choisir le same-day</a>
       </article>
     </div>
-    <p class="note rv">Colis de moins de 1 kg · Livraison à Casablanca uniquement.</p>
+    <p class="note rv">Livraison à Casablanca uniquement · Commande avant 13h = same-day.</p>
+  </div>
+</section>
+
+<section id="zones">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <span class="eyebrow">Zones de livraison</span>
+      <h2>On livre partout à Casablanca</h2>
+      <p>Commande avant 13h = livraison le même jour en same-day.</p>
+    </div>
+    <div class="zones rv">
+      <span class="zone hot">Maârif</span><span class="zone">Gauthier</span><span class="zone">Anfa</span><span class="zone">Ain Diab</span><span class="zone">Bourgogne</span><span class="zone">Hay Hassani</span><span class="zone">Oulfa</span><span class="zone">Sidi Maarouf</span><span class="zone">Californie</span><span class="zone">Aïn Sebaâ</span><span class="zone">Sidi Bernoussi</span><span class="zone">Hay Mohammadi</span><span class="zone">Derb Sultan</span><span class="zone">Centre-ville</span><span class="zone hot">+ tout Casablanca</span>
+    </div>
   </div>
 </section>
 
@@ -422,7 +482,7 @@ footer a:hover{color:var(--gold-l)}
     </div>
     <div class="faq">
       <div class="qa rv"><button aria-expanded="false"><span>Quelles zones livrez-vous ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>Nous livrons uniquement à Casablanca, pour les vendeurs en ligne et les entreprises.</p></div></div>
-      <div class="qa rv"><button aria-expanded="false"><span>Quel est le poids maximum d'un colis ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>Nous prenons en charge les colis de moins de 1 kg.</p></div></div>
+      <div class="qa rv"><button aria-expanded="false"><span>Quels colis livrez-vous ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>Nous livrons les colis e-commerce standards à Casablanca. Pour les colis volumineux ou lourds, contactez-nous sur WhatsApp.</p></div></div>
       <div class="qa rv"><button aria-expanded="false"><span>Quand est-ce que je reçois mon argent ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>Grâce au cashback, vous récupérez votre argent sous 12 heures par virement instantané.</p></div></div>
       <div class="qa rv"><button aria-expanded="false"><span>Comment fonctionnent les retours ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>Les retours sont gratuits. Si un client refuse ou renvoie un colis, vous ne payez rien de plus.</p></div></div>
       <div class="qa rv"><button aria-expanded="false"><span>Comment commencer avec Fasto ?</span><span class="plus"><svg><use href="#i-plus"/></svg></span></button><div class="ans"><p>C'est simple : écrivez-nous sur WhatsApp au 0777 878 397 et on vous explique la suite.</p></div></div>
@@ -472,7 +532,7 @@ footer a:hover{color:var(--gold-l)}
         </ul>
       </div>
     </div>
-    <div class="copy"><span>© <span id="yr">2026</span> Fasto. Tous droits réservés.</span><span>Casablanca uniquement · Colis &lt; 1 kg</span></div>
+    <div class="copy"><span>© <span id="yr">2026</span> Fasto. Tous droits réservés.</span><span>Casablanca uniquement</span></div>
   </div>
 </footer>
 
