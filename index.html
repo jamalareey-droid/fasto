@@ -234,6 +234,11 @@ footer a:hover{color:var(--gold-l)}
 @keyframes dash{to{stroke-dashoffset:-560}}
 .pin-label{font:700 11px system-ui;fill:#e8eef8}
 @media(prefers-reduced-motion:reduce){.route-line,.v-parcel,.v-chip{animation:none!important}}
+
+.auth-btns{display:flex;gap:8px;align-items:center}
+.btn-login{color:#fff;font-weight:700;padding:10px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45);font-size:.92rem}
+.btn-login:hover{background:rgba(255,255,255,.12)}
+@media(max-width:640px){.nav-phone{display:none}.btn-login{padding:8px 10px;font-size:.85rem}}
 </style>
 </head>
 <body>
@@ -273,7 +278,7 @@ footer a:hover{color:var(--gold-l)}
       <a href="#faq">FAQ</a>
     </nav>
     <div class="nav-right"><a class="nav-phone" href="tel:+212777878397">0777 878 397</a>
-      <a class="btn btn-gold" href="https://wa.me/212777878397" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp</a>
+      <span class="auth-btns"><a class="btn-login" href="login.html">تسجيل الدخول</a><a class="btn btn-gold" href="signup.html">إنشاء حساب</a></span>
       <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
     </div>
   </div>
