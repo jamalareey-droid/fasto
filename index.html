@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fasto — Livraison e-commerce à Casablanca | Fast &amp; Fiable</title>
 <meta name="description" content="Fasto livre les colis des vendeurs en ligne à Casablanca : 20 DH en 24h, 25 DH en 3-4h, cashback sous 12h, retours gratuits, paiement à la livraison.">
-<meta name="theme-color" content="#0a2a5e">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2a5e'/%3E%3Cpath fill='%23d9a93b' d='M36 8 16 36h13l-3 20 22-30H34l2-18z'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#014839">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23014839'/%3E%3Cpath fill='%23d9a93b' d='M36 8 16 36h13l-3 20 22-30H34l2-18z'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_MA">
 <meta property="og:title" content="Fasto — Livraison e-commerce à Casablanca | Fast &amp; Fiable">
@@ -16,10 +16,10 @@
 <meta name="twitter:description" content="Livraison à Casablanca pour vendeurs en ligne : cashback 12h, retours gratuits, paiement à la livraison.">
 <style>
 :root{
-  --green:#0a2a5e;--green-d:#061c40;--green-m:#14418c;--green-l:#e8eef8;
+  --green:#014839;--green-d:#012f25;--green-m:#0a5c4a;--green-l:#e8f3ef;
   --gold:#d9a93b;--gold-l:#f3d98a;--gold-d:#b8871c;
-  --ink:#0d1b2e;--muted:#5b6a7d;--bg:#fbfaf6;--white:#fff;
-  --r:22px;--shadow:0 18px 50px -20px rgba(10,42,94,.35);
+  --ink:#0d2620;--muted:#5b6f69;--bg:#fbfaf6;--white:#fff;
+  --r:22px;--shadow:0 18px 50px -20px rgba(1,72,57,.35);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -48,13 +48,13 @@ h2{font-size:clamp(1.8rem,5.5vw,2.8rem);line-height:1.15;color:var(--green);lett
 .btn-block{width:100%}
 
 /* header */
-header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,42,94,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(1,72,57,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.5rem;letter-spacing:-.02em}
 .logo-mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--gold-l),var(--gold));display:grid;place-items:center}
 .logo-mark svg{width:22px;height:22px}
 .logo small{display:none;font-size:.62rem;font-weight:600;letter-spacing:.1em;color:var(--gold-l);text-transform:uppercase;margin-left:2px;align-self:flex-end;padding-bottom:6px}
-.links{display:none;gap:30px;color:#dbe6f5;font-weight:600;font-size:.95rem}
+.links{display:none;gap:30px;color:#dcebe6;font-weight:600;font-size:.95rem}
 .links a:hover{color:var(--gold-l)}
 .nav .btn{padding:10px 18px;font-size:.9rem}
 .nav-right{display:flex;align-items:center;gap:10px}
@@ -62,18 +62,18 @@ header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,42,94,.
 .burger svg{width:26px;height:26px}
 .mobile-menu{display:none;flex-direction:column;background:var(--green-d);padding:10px 20px 22px;border-top:1px solid rgba(255,255,255,.08)}
 .mobile-menu.open{display:flex}
-.mobile-menu a{color:#e8eef8;padding:14px 4px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.08)}
+.mobile-menu a{color:#e8f3ef;padding:14px 4px;font-weight:600;border-bottom:1px solid rgba(255,255,255,.08)}
 @media(min-width:900px){.links{display:flex}.burger{display:none}.mobile-menu{display:none!important}.logo small{display:block}}
 
 /* hero */
-.hero{position:relative;background:radial-gradient(900px 500px at 85% 0%,rgba(217,169,59,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(20,65,140,.9),transparent 60%),linear-gradient(160deg,var(--green) 0%,var(--green-d) 100%);color:#fff;padding:130px 0 80px;overflow:hidden}
+.hero{position:relative;background:radial-gradient(900px 500px at 85% 0%,rgba(217,169,59,.22),transparent 60%),radial-gradient(700px 500px at 0% 100%,rgba(10,92,74,.9),transparent 60%),linear-gradient(160deg,var(--green) 0%,var(--green-d) 100%);color:#fff;padding:130px 0 80px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000 0%,transparent 80%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 80%)}
 .hero-grid{position:relative;display:grid;gap:48px;align-items:center}
 .pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:.85rem;font-weight:600;color:var(--gold-l);margin-bottom:20px}
 .pill i{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(217,169,59,.25)}
 .hero h1{font-size:clamp(2.3rem,8.2vw,4.3rem);line-height:1.05;letter-spacing:-.03em;font-weight:800}
 .hero h1 em{font-style:normal;color:var(--gold)}
-.hero .sub{margin-top:20px;font-size:clamp(1.05rem,3.2vw,1.25rem);color:#d3e0f2;max-width:560px}
+.hero .sub{margin-top:20px;font-size:clamp(1.05rem,3.2vw,1.25rem);color:#d6e8e2;max-width:560px}
 .hero .sub b{color:#fff}
 .hero .darija{margin-top:14px;font-size:1.25rem;color:var(--gold-l);font-weight:700}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
@@ -121,7 +121,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,42,94,.
 /* services */
 .bg-soft{background:var(--green-l)}
 .cards{display:grid;gap:18px}
-.card{background:#fff;border-radius:var(--r);padding:30px 26px;border:1px solid rgba(10,42,94,.08);transition:transform .3s,box-shadow .3s}
+.card{background:#fff;border-radius:var(--r);padding:30px 26px;border:1px solid rgba(1,72,57,.08);transition:transform .3s,box-shadow .3s}
 .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
 .ico{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,var(--green),var(--green-m));color:var(--gold-l);display:grid;place-items:center;margin-bottom:20px}
 .ico svg{width:28px;height:28px}
@@ -134,7 +134,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,42,94,.
 /* pricing */
 .price-grid{display:grid;gap:22px;max-width:860px;margin-inline:auto}
 .price{position:relative;background:#fff;border-radius:28px;padding:36px 28px;border:2px solid #e8e3d2}
-.price.hot{background:linear-gradient(160deg,var(--green),var(--green-d));color:#fff;border-color:var(--gold);box-shadow:0 30px 70px -25px rgba(10,42,94,.7)}
+.price.hot{background:linear-gradient(160deg,var(--green),var(--green-d));color:#fff;border-color:var(--gold);box-shadow:0 30px 70px -25px rgba(1,72,57,.7)}
 .ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:linear-gradient(135deg,var(--gold-l),var(--gold));color:var(--green-d);font-weight:800;font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;padding:7px 16px;border-radius:999px;white-space:nowrap}
 .price h3{font-size:1.2rem;color:var(--green)}
 .price.hot h3{color:var(--gold-l)}
@@ -152,7 +152,7 @@ header{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(10,42,94,.
 @media(min-width:720px){.price-grid{grid-template-columns:1fr 1fr}.price.hot{transform:scale(1.04)}}
 
 /* compare */
-.table-wrap{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid rgba(10,42,94,.1);box-shadow:var(--shadow)}
+.table-wrap{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid rgba(1,72,57,.1);box-shadow:var(--shadow)}
 table{width:100%;border-collapse:collapse;min-width:0}
 th,td{padding:18px 14px;text-align:left;font-size:.92rem;vertical-align:middle}
 thead th{background:var(--green);color:#fff;font-size:.9rem}
@@ -165,7 +165,7 @@ td.c{color:var(--muted)}
 .ok svg{width:18px;height:18px;color:var(--green);flex:none}
 @media(min-width:640px){th,td{padding:22px 26px;font-size:1rem}}
 .perks{display:grid;gap:14px;margin-top:30px}
-.perk{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:16px 18px;border:1px solid rgba(10,42,94,.08);font-weight:600;color:var(--green)}
+.perk{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:16px 18px;border:1px solid rgba(1,72,57,.08);font-weight:600;color:var(--green)}
 .perk .ico{width:44px;height:44px;margin:0;border-radius:13px;flex:none}
 .perk .ico svg{width:22px;height:22px}
 @media(min-width:760px){.perks{grid-template-columns:repeat(3,1fr)}}
@@ -184,7 +184,7 @@ td.c{color:var(--muted)}
 /* final cta */
 .cta-band{background:radial-gradient(600px 300px at 90% 0%,rgba(217,169,59,.28),transparent 60%),linear-gradient(150deg,var(--green),var(--green-d));color:#fff;border-radius:34px;padding:56px 26px;text-align:center;position:relative;overflow:hidden}
 .cta-band h2{color:#fff;max-width:640px;margin:0 auto}
-.cta-band p{color:#d3e0f2;margin:16px auto 0;max-width:520px;font-size:1.08rem}
+.cta-band p{color:#d6e8e2;margin:16px auto 0;max-width:520px;font-size:1.08rem}
 .cta-band .ar-line{display:block;margin-top:14px;color:var(--gold-l);font-weight:700;font-size:1.3rem}
 .cta-band .cta-row{justify-content:center}
 .cta-section{padding-top:20px}
@@ -232,7 +232,7 @@ footer a:hover{color:var(--gold-l)}
 .visual{display:block!important;margin-top:8px}
 .route-line{stroke-dasharray:7 7;animation:dash 22s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-560}}
-.pin-label{font:700 11px system-ui;fill:#e8eef8}
+.pin-label{font:700 11px system-ui;fill:#e8f3ef}
 @media(prefers-reduced-motion:reduce){.route-line,.v-parcel,.v-chip{animation:none!important}}
 
 .auth-btns{display:flex;gap:8px;align-items:center}
@@ -241,35 +241,35 @@ footer a:hover{color:var(--gold-l)}
 @media(max-width:640px){.nav-phone{display:none}.btn-login{padding:8px 10px;font-size:.85rem}}
 
 /* chrono-style light hero */
-header{background:rgba(255,255,255,.96);border-bottom:1px solid #e3ecf7}
-.logo{color:#0a2a5e}.links{color:#14418c}.links a:hover{color:#d9a93b}
-.nav-phone{color:#0a2a5e}.btn-login{color:#0a2a5e;border-color:#b9cdea}.btn-login:hover{background:#e8eef8}
-.burger{color:#0a2a5e}.mobile-menu{background:#fff}.mobile-menu a{color:#0a2a5e;border-bottom:1px solid #e3ecf7}
-.hero{background:linear-gradient(115deg,#dff1fb 0%,#eef7fd 42%,#ffffff 62%);color:#0a2a5e;padding:120px 0 70px}
+header{background:rgba(255,255,255,.96);border-bottom:1px solid #e0eee6}
+.logo{color:#014839}.links{color:#0a5c4a}.links a:hover{color:#d9a93b}
+.nav-phone{color:#014839}.btn-login{color:#014839;border-color:#a9d3c0}.btn-login:hover{background:#e8f3ef}
+.burger{color:#014839}.mobile-menu{background:#fff}.mobile-menu a{color:#014839;border-bottom:1px solid #e0eee6}
+.hero{background:linear-gradient(115deg,#dcf0e6 0%,#eef7f2 42%,#ffffff 62%);color:#014839;padding:120px 0 70px}
 .hero::before{display:none}
-.hero h1{color:#0a2a5e;text-transform:uppercase}
-.hero h1 em{color:#1b7fd4}
-.hero .sub{color:#33506e}.hero .sub b{color:#0a2a5e}
+.hero h1{color:#014839;text-transform:uppercase}
+.hero h1 em{color:#0a5c4a}
+.hero .sub{color:#2c4a40}.hero .sub b{color:#014839}
 .hero .darija{color:#b8871c}
-.pill{background:#fff;color:#14418c;border:1px solid #cfe3f5}
-.badge{background:#fff;border:1px solid #cfe3f5;color:#0a2a5e}
-.btn-ghost{border-color:#14418c;color:#14418c}.btn-ghost:hover{background:#e8eef8}
-.track{max-width:640px;border:1px solid #e3ecf7}
-.track-tabs{display:flex;justify-content:space-around;border-bottom:1.5px solid #e3ecf7;margin-bottom:16px}
-.track-tabs span{padding:10px 6px;font-weight:700;color:#5b6a7d;font-size:.92rem;text-align:center}
-.track-tabs span.on{color:#0a2a5e;border-bottom:3px solid #1b7fd4}
-.track input{border-color:#d8e0ee}
-.v-card{background:linear-gradient(145deg,#dff1fb,#ffffff);border:1px solid #cfe3f5}
-.pin-label{fill:#14418c}
-.hero-tag{margin-top:22px;font-weight:700;letter-spacing:.04em;color:#33506e;text-transform:uppercase;font-size:.9rem}
+.pill{background:#fff;color:#0a5c4a;border:1px solid #cfe8dc}
+.badge{background:#fff;border:1px solid #cfe8dc;color:#014839}
+.btn-ghost{border-color:#0a5c4a;color:#0a5c4a}.btn-ghost:hover{background:#e8f3ef}
+.track{max-width:640px;border:1px solid #e0eee6}
+.track-tabs{display:flex;justify-content:space-around;border-bottom:1.5px solid #e0eee6;margin-bottom:16px}
+.track-tabs span{padding:10px 6px;font-weight:700;color:#5b6f69;font-size:.92rem;text-align:center}
+.track-tabs span.on{color:#014839;border-bottom:3px solid #0a5c4a}
+.track input{border-color:#d8e8e0}
+.v-card{background:linear-gradient(145deg,#dcf0e6,#ffffff);border:1px solid #cfe8dc}
+.pin-label{fill:#0a5c4a}
+.hero-tag{margin-top:22px;font-weight:700;letter-spacing:.04em;color:#2c4a40;text-transform:uppercase;font-size:.9rem}
 
 /* big tracking card right */
-.track{max-width:none;width:100%;padding:34px 32px;border-radius:28px;border:2px solid #f3d98a;box-shadow:0 30px 70px -25px rgba(10,42,94,.45);position:relative;align-self:center}
-.track::before{content:"📦 Suivi en direct";position:absolute;top:-16px;left:28px;background:linear-gradient(135deg,#f3d98a,#d9a93b);color:#061c40;font-weight:800;font-size:.85rem;padding:7px 16px;border-radius:999px}
+.track{max-width:none;width:100%;padding:34px 32px;border-radius:28px;border:2px solid #f3d98a;box-shadow:0 30px 70px -25px rgba(1,72,57,.45);position:relative;align-self:center}
+.track::before{content:"📦 Suivi en direct";position:absolute;top:-16px;left:28px;background:linear-gradient(135deg,#f3d98a,#d9a93b);color:#012f25;font-weight:800;font-size:.85rem;padding:7px 16px;border-radius:999px}
 .track-tabs span{font-size:1.02rem;padding:14px 6px}
 .track label{font-size:1.1rem;margin-top:6px}
 .track input{padding:19px 18px;font-size:1.12rem;border-radius:16px}
-.track .btn{padding:19px 30px;font-size:1.02rem;border-radius:16px;background:linear-gradient(135deg,#14418c,#0a2a5e);color:#fff}
+.track .btn{padding:19px 30px;font-size:1.02rem;border-radius:16px;background:linear-gradient(135deg,#0a5c4a,#014839);color:#fff}
 .track small{font-size:.9rem;margin-top:14px}
 @media(min-width:960px){.hero-grid{grid-template-columns:1fr 1fr}}
 
@@ -308,7 +308,7 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid #e3ecf7}
 <header>
   <div class="wrap nav">
     <a href="#top" class="logo" aria-label="Fasto">
-      <span class="logo-mark"><svg viewBox="0 0 24 24"><path fill="#061c40" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
+      <span class="logo-mark"><svg viewBox="0 0 24 24"><path fill="#012f25" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
       Fasto<small>Fast &amp; Fiable</small>
     </a>
     <nav class="links" aria-label="Navigation principale">
@@ -383,9 +383,9 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid #e3ecf7}
         <path d="M100 20 175 58v84l-75 38-75-38V58z" fill="url(#g1)"/>
         <path d="M100 20 175 58 100 96 25 58z" fill="#f7e3a3"/>
         <path d="M100 96v84l75-38V58z" fill="url(#g2)"/>
-        <path d="M100 20 62 39l75 38 38-19z" fill="#0a2a5e" opacity=".85"/>
-        <path d="M100 96v84" stroke="#0a2a5e" stroke-width="0" />
-        <rect x="118" y="108" width="40" height="26" rx="4" fill="#0a2a5e" opacity=".9" transform="skewY(-26) translate(0 62)"/>
+        <path d="M100 20 62 39l75 38 38-19z" fill="#014839" opacity=".85"/>
+        <path d="M100 96v84" stroke="#014839" stroke-width="0" />
+        <rect x="118" y="108" width="40" height="26" rx="4" fill="#014839" opacity=".9" transform="skewY(-26) translate(0 62)"/>
       </svg>
       <div class="v-chip c1"><span class="ic"><svg><use href="#i-bolt"/></svg></span><div><b>3-4 heures</b><span>Livraison same-day</span></div></div>
       <div class="v-chip c2"><span class="ic"><svg><use href="#i-cash"/></svg></span><div><b>Cashback 12h</b><span>Virement instantané</span></div></div>
@@ -560,7 +560,7 @@ header{background:rgba(255,255,255,.96);border-bottom:1px solid #e3ecf7}
   <div class="wrap">
     <div class="foot">
       <div>
-        <a href="#top" class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24"><path fill="#061c40" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>Fasto</a>
+        <a href="#top" class="logo"><span class="logo-mark"><svg viewBox="0 0 24 24"><path fill="#012f25" d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>Fasto</a>
         <p>Fast &amp; Fiable. Livraison e-commerce à Casablanca pour les vendeurs en ligne.</p>
       </div>
       <div>
