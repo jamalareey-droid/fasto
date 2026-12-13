@@ -239,6 +239,29 @@ footer a:hover{color:var(--gold-l)}
 .btn-login{color:#fff;font-weight:700;padding:10px 14px;border-radius:999px;border:1.5px solid rgba(255,255,255,.45);font-size:.92rem}
 .btn-login:hover{background:rgba(255,255,255,.12)}
 @media(max-width:640px){.nav-phone{display:none}.btn-login{padding:8px 10px;font-size:.85rem}}
+
+/* chrono-style light hero */
+header{background:rgba(255,255,255,.96);border-bottom:1px solid #e3ecf7}
+.logo{color:#0a2a5e}.links{color:#14418c}.links a:hover{color:#d9a93b}
+.nav-phone{color:#0a2a5e}.btn-login{color:#0a2a5e;border-color:#b9cdea}.btn-login:hover{background:#e8eef8}
+.burger{color:#0a2a5e}.mobile-menu{background:#fff}.mobile-menu a{color:#0a2a5e;border-bottom:1px solid #e3ecf7}
+.hero{background:linear-gradient(115deg,#dff1fb 0%,#eef7fd 42%,#ffffff 62%);color:#0a2a5e;padding:120px 0 70px}
+.hero::before{display:none}
+.hero h1{color:#0a2a5e;text-transform:uppercase}
+.hero h1 em{color:#1b7fd4}
+.hero .sub{color:#33506e}.hero .sub b{color:#0a2a5e}
+.hero .darija{color:#b8871c}
+.pill{background:#fff;color:#14418c;border:1px solid #cfe3f5}
+.badge{background:#fff;border:1px solid #cfe3f5;color:#0a2a5e}
+.btn-ghost{border-color:#14418c;color:#14418c}.btn-ghost:hover{background:#e8eef8}
+.track{max-width:640px;border:1px solid #e3ecf7}
+.track-tabs{display:flex;justify-content:space-around;border-bottom:1.5px solid #e3ecf7;margin-bottom:16px}
+.track-tabs span{padding:10px 6px;font-weight:700;color:#5b6a7d;font-size:.92rem;text-align:center}
+.track-tabs span.on{color:#0a2a5e;border-bottom:3px solid #1b7fd4}
+.track input{border-color:#d8e0ee}
+.v-card{background:linear-gradient(145deg,#dff1fb,#ffffff);border:1px solid #cfe3f5}
+.pin-label{fill:#14418c}
+.hero-tag{margin-top:22px;font-weight:700;letter-spacing:.04em;color:#33506e;text-transform:uppercase;font-size:.9rem}
 </style>
 </head>
 <body>
@@ -296,7 +319,7 @@ footer a:hover{color:var(--gold-l)}
   <div class="wrap hero-grid">
     <div>
       <span class="pill rv"><i></i>Casablanca uniquement · Vendeurs en ligne</span>
-      <h1 class="rv d1">Livraison e-commerce à <em>Casablanca</em></h1>
+      <h1 class="rv d1">Les experts de la livraison <em>e-commerce</em> à Casablanca</h1>
       <p class="sub rv d2">On récupère le colis chez vous, on le livre chez votre client à Casablanca, et <b>vous récupérez votre argent en 12h</b>. À partir de 20 DH, retours gratuits.</p>
       <p class="darija ar rv d2" dir="rtl" lang="ar">فلوسك كترجع ليك فـ 12 ساعة!</p>
       <div class="cta-row rv d3">
@@ -311,13 +334,15 @@ footer a:hover{color:var(--gold-l)}
       </div>
 
       <form class="track rv d3" id="trackForm" autocomplete="off">
+        <div class="track-tabs"><span class="on">🔍 Suivre mon colis</span><span>🧮 Tarifs et devis</span><span>📦 Envoyer un colis</span></div>
         <label for="trackInput"><svg><use href="#i-search"/></svg>Suivre un colis</label>
         <div class="track-row">
-          <input id="trackInput" type="text" placeholder="Numéro de colis ou de suivi" aria-label="Numéro de colis">
-          <button class="btn btn-green" type="submit">Suivre</button>
+          <input id="trackInput" type="text" placeholder="EX : FST-123456" aria-label="Numéro de colis">
+          <button class="btn btn-green" type="submit">SUIVRE MON COLIS</button>
         </div>
         <small>Le suivi se fait par WhatsApp : envoyez votre numéro, on vous répond.</small>
       </form>
+      <p class="hero-tag rv d3">De Maârif à Sidi Bernoussi, vos colis livrés à votre adresse !</p>
     </div>
 
     <div class="visual rv d2" aria-hidden="true">
